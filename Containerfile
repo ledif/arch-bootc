@@ -52,6 +52,9 @@ RUN pacman -Sy --noconfirm \
   sudo \
   fastfetch \
   btop \
+  strace \
+  networkmanager \
+  vim \
   shadow && \
   pacman -S --clean --clean && \
   rm -rf /var/cache/pacman/pkg/*
